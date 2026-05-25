@@ -1,0 +1,41 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / Rider / JetBrains
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.DotSettings.user
+
+# Build and debug output
+Build/
+Debug/
+Release/
+*.pdb
+*.obj
+*.ilk
+*.log
+
+# Unreal local files
+*.sln.DotSettings.user
+*.xcworkspace
+*.xcodeproj
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Optional plugin/package output
+Plugins/*/Intermediate/
+Plugins/*/Binaries/
